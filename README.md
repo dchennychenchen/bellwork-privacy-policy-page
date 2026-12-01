@@ -9,7 +9,7 @@ BellWork stores the following information locally on your device:
 - Training history, including workout dates, completed rounds, and time spent working and resting
 - Timer progress used to recover an interrupted workout
 - App preferences, such as sound and haptic settings
-- 
+
 BellWork uses your training history to calculate the insights you see in the app. BellWork does not require an account. We do not automatically receive your workout records, store them on developer-operated servers, sell them, or send their contents to Google for advertising.
 
 ## Advertising
